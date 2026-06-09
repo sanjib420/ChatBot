@@ -1,0 +1,42 @@
+.sidebar {
+  width: 280px;
+  background: #13294b;
+  color: white;
+  padding: 20px;
+  height: 100vh;
+}
+
+.new-chat-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.new-chat-btn:hover {
+  background: #1d4ed8;
+}
+
+.session-list {
+  margin-top: 20px;
+}
+
+.session-item {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #1b3b68;
+}
+
+.session-item:hover {
+  background: #21487d;
+}
+
+.session-item.active {
+  background: #2563eb;
+}

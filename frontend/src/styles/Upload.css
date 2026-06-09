@@ -1,0 +1,64 @@
+.upload-section {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.upload-section input[type="file"] {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #2a4a7a;
+  border-radius: 10px;
+  background: #1b3358;
+  color: white;
+}
+
+.upload-section input[type="file"]::file-selector-button {
+  background: #5b8cff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.upload-section button {
+  background: #5b8cff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.upload-section button:hover {
+  background: #4a7cff;
+}
+
+.upload-section button:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+}
+
+/* Summary Card */
+
+.summary-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: #0c1f3c;
+  border-radius: 12px;
+  border: 1px solid #2a4a7a;
+}
+
+.summary-box h3 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+.summary-box p {
+  color: #dbeafe;
+  line-height: 1.8;
+}
